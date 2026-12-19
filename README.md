@@ -10,7 +10,7 @@ The system supports full-text search, filtering, sorting, relevance ranking, and
 
 It explores how modern search infrastructure separates transactional data storage from search indexing and retrieval.
 
-## 2. Problem Statement
+## 2. Problem Statement:
 
 A traditional relational database is suitable for structured transactional data, but complex search requirements can become difficult to optimize.
 
