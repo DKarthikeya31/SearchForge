@@ -2,7 +2,7 @@
 
 > A scalable product discovery and search platform built using Java, Elasticsearch/OpenSearch, PostgreSQL, and Redis to demonstrate information retrieval, indexing, filtering, relevance ranking, and search performance optimization.
 
-## 1. Overview
+## 1. Overview:
 
 SearchForge is a product discovery engine designed to help users find relevant products efficiently.
 
