@@ -33,7 +33,7 @@ SearchForge explores how dedicated search engines improve these capabilities.
 - Manage categories.
 - Manage product availability.
 
-### Search
+### Search:
 - Full-text product search.
 - Keyword matching.
 - Multi-field search.
