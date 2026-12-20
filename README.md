@@ -1,4 +1,4 @@
-# SearchForge: Scalable Product Discovery and Ranking Enginee
+# SearchForge: Scalable Product Discovery and Ranking Engine
 
 > A scalable product discovery and search platform built using Java, Elasticsearch/OpenSearch, PostgreSQL, and Redis to demonstrate information retrieval, indexing, filtering, relevance ranking, and search performance optimization.
 
