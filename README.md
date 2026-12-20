@@ -25,7 +25,7 @@ For example, an e-commerce application may need to support:
 
 SearchForge explores how dedicated search engines improve these capabilities.
 
-## 3. Core Features
+## 3. Core Features:
 
 ### Product Management
 - Create products.
