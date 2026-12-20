@@ -40,7 +40,7 @@ SearchForge explores how dedicated search engines improve these capabilities.
 - Pagination.
 - Search suggestions.
 
-### Filtering and Sorting
+### Filtering and Sorting:
 - Category filtering.
 - Price range filtering.
 - Brand filtering.
